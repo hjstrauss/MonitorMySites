@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.hjstrauss.de.ico",
     "slug": "hj-strauss",
     "status": "down",
-    "uptime": "98.21%",
-    "uptimeDay": "98.64%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "94.82%",
+    "uptime": "98.20%",
+    "uptimeDay": "94.22%",
+    "uptimeWeek": "99.17%",
+    "uptimeMonth": "99.81%",
+    "uptimeYear": "94.80%",
     "time": 1545,
     "timeDay": 1533,
     "timeWeek": 1646,
@@ -108,7 +108,7 @@
       "2026-08-02": 153,
       "2026-09-17": 109,
       "2026-09-18": 152,
-      "2026-12-17": 20
+      "2026-12-17": 83
     }
   },
   {
@@ -117,11 +117,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.reimeohnesinnundverstand.de.ico",
     "slug": "reime-ohne-sinn-und-verstand",
     "status": "down",
-    "uptime": "98.24%",
-    "uptimeDay": "98.97%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "94.91%",
+    "uptime": "98.23%",
+    "uptimeDay": "94.55%",
+    "uptimeWeek": "99.22%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "94.89%",
     "time": 1527,
     "timeDay": 1948,
     "timeWeek": 1722,
@@ -219,7 +219,7 @@
       "2026-08-02": 148,
       "2026-09-17": 104,
       "2026-09-18": 148,
-      "2026-12-17": 15
+      "2026-12-17": 78
     }
   },
   {
@@ -229,10 +229,10 @@
     "slug": "griffo",
     "status": "down",
     "uptime": "98.24%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "94.94%",
+    "uptimeDay": "94.89%",
+    "uptimeWeek": "99.27%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "94.93%",
     "time": 1565,
     "timeDay": 1609,
     "timeWeek": 1742,
@@ -330,7 +330,7 @@
       "2026-08-02": 143,
       "2026-09-17": 99,
       "2026-09-18": 143,
-      "2026-12-17": 10
+      "2026-12-17": 74
     }
   },
   {
@@ -340,10 +340,10 @@
     "slug": "opa-hansi",
     "status": "down",
     "uptime": "97.92%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "94.95%",
+    "uptimeDay": "95.22%",
+    "uptimeWeek": "99.32%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "94.94%",
     "time": 820,
     "timeDay": 1064,
     "timeWeek": 856,
@@ -438,7 +438,7 @@
       "2026-08-02": 139,
       "2026-09-17": 94,
       "2026-09-18": 138,
-      "2026-12-17": 5
+      "2026-12-17": 69
     }
   },
   {
@@ -533,11 +533,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.koelbelinchen.de.ico",
     "slug": "koelbelinchen-art",
     "status": "down",
-    "uptime": "94.52%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "94.52%",
+    "uptime": "94.51%",
+    "uptimeDay": "95.55%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "94.51%",
     "time": 1601,
     "timeDay": 1529,
     "timeWeek": 1672,
@@ -604,7 +604,7 @@
       "2026-08-02": 134,
       "2026-09-17": 85,
       "2026-09-18": 133,
-      "2026-12-17": 1
+      "2026-12-17": 64
     }
   }
 ]
