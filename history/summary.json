@@ -4,16 +4,16 @@
     "url": "https://www.hjstrauss.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.hjstrauss.de.ico",
     "slug": "hj-strauss",
-    "status": "up",
-    "uptime": "98.20%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.18%",
-    "uptimeMonth": "99.58%",
+    "status": "down",
+    "uptime": "98.21%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "97.98%",
+    "uptimeMonth": "99.54%",
     "uptimeYear": "94.79%",
     "time": 1545,
     "timeDay": 968,
-    "timeWeek": 1533,
-    "timeMonth": 1476,
+    "timeWeek": 1523,
+    "timeMonth": 1489,
     "timeYear": 1543,
     "dailyMinutesDown": {
       "2025-12-23": 21,
@@ -107,7 +107,8 @@
       "2026-08-02": 153,
       "2026-09-17": 109,
       "2026-09-18": 152,
-      "2026-12-17": 184
+      "2026-12-17": 184,
+      "2026-12-20": 20
     }
   },
   {
@@ -115,16 +116,16 @@
     "url": "https://www.reimeohnesinnundverstand.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.reimeohnesinnundverstand.de.ico",
     "slug": "reime-ohne-sinn-und-verstand",
-    "status": "up",
+    "status": "down",
     "uptime": "98.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.22%",
-    "uptimeMonth": "99.59%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "98.08%",
+    "uptimeMonth": "99.56%",
     "uptimeYear": "94.88%",
     "time": 1531,
     "timeDay": 1333,
-    "timeWeek": 1765,
-    "timeMonth": 1560,
+    "timeWeek": 1828,
+    "timeMonth": 1574,
     "timeYear": 1534,
     "dailyMinutesDown": {
       "2025-12-23": 20,
@@ -217,7 +218,8 @@
       "2026-08-02": 148,
       "2026-09-17": 104,
       "2026-09-18": 148,
-      "2026-12-17": 179
+      "2026-12-17": 179,
+      "2026-12-20": 15
     }
   },
   {
@@ -225,16 +227,16 @@
     "url": "https://www.griffo.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.griffo.de.ico",
     "slug": "griffo",
-    "status": "up",
+    "status": "down",
     "uptime": "98.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.27%",
-    "uptimeMonth": "99.60%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "98.17%",
+    "uptimeMonth": "99.58%",
     "uptimeYear": "94.92%",
-    "time": 1564,
+    "time": 1563,
     "timeDay": 971,
-    "timeWeek": 1510,
-    "timeMonth": 1491,
+    "timeWeek": 1495,
+    "timeMonth": 1492,
     "timeYear": 1560,
     "dailyMinutesDown": {
       "2025-12-23": 20,
@@ -327,7 +329,8 @@
       "2026-08-02": 143,
       "2026-09-17": 99,
       "2026-09-18": 143,
-      "2026-12-17": 174
+      "2026-12-17": 174,
+      "2026-12-20": 10
     }
   },
   {
@@ -335,16 +338,16 @@
     "url": "https://www.opahansi.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.opahansi.de.ico",
     "slug": "opa-hansi",
-    "status": "up",
+    "status": "down",
     "uptime": "97.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.32%",
-    "uptimeMonth": "99.61%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "98.27%",
+    "uptimeMonth": "99.60%",
     "uptimeYear": "94.93%",
     "time": 819,
     "timeDay": 736,
-    "timeWeek": 794,
-    "timeMonth": 746,
+    "timeWeek": 798,
+    "timeMonth": 745,
     "timeYear": 813,
     "dailyMinutesDown": {
       "2025-12-23": 19,
@@ -434,7 +437,8 @@
       "2026-08-02": 139,
       "2026-09-17": 94,
       "2026-09-18": 138,
-      "2026-12-17": 169
+      "2026-12-17": 169,
+      "2026-12-20": 5
     }
   },
   {
@@ -450,8 +454,8 @@
     "uptimeYear": "97.07%",
     "time": 1851,
     "timeDay": 1744,
-    "timeWeek": 2122,
-    "timeMonth": 2350,
+    "timeWeek": 2182,
+    "timeMonth": 2307,
     "timeYear": 1858,
     "dailyMinutesDown": {
       "2026-08-13": 139,
@@ -528,16 +532,16 @@
     "url": "https://www.koelbelinchen.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.koelbelinchen.de.ico",
     "slug": "koelbelinchen-art",
-    "status": "up",
-    "uptime": "94.54%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.37%",
+    "status": "down",
+    "uptime": "94.55%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "98.36%",
     "uptimeMonth": "99.62%",
-    "uptimeYear": "94.54%",
+    "uptimeYear": "94.55%",
     "time": 1599,
     "timeDay": 1369,
-    "timeWeek": 1531,
-    "timeMonth": 1517,
+    "timeWeek": 1560,
+    "timeMonth": 1521,
     "timeYear": 1599,
     "dailyMinutesDown": {
       "2026-02-04": 40,
@@ -600,7 +604,8 @@
       "2026-08-02": 134,
       "2026-09-17": 85,
       "2026-09-18": 133,
-      "2026-12-17": 165
+      "2026-12-17": 165,
+      "2026-12-20": 0
     }
   }
 ]
