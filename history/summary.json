@@ -231,9 +231,9 @@
     "slug": "griffo",
     "status": "up",
     "uptime": "98.23%",
-    "uptimeDay": "99.24%",
-    "uptimeWeek": "95.83%",
-    "uptimeMonth": "99.04%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "95.94%",
+    "uptimeMonth": "99.07%",
     "uptimeYear": "94.87%",
     "time": 1563,
     "timeDay": 1202,
@@ -332,8 +332,7 @@
       "2026-09-17": 99,
       "2026-09-18": 143,
       "2026-12-17": 174,
-      "2026-12-20": 235,
-      "2026-12-22": 11
+      "2026-12-20": 235
     }
   },
   {
@@ -342,10 +341,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.opahansi.de.ico",
     "slug": "opa-hansi",
     "status": "up",
-    "uptime": "97.91%",
-    "uptimeDay": "99.57%",
-    "uptimeWeek": "95.98%",
-    "uptimeMonth": "99.07%",
+    "uptime": "97.90%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "96.04%",
+    "uptimeMonth": "99.09%",
     "uptimeYear": "94.89%",
     "time": 818,
     "timeDay": 784,
@@ -441,8 +440,7 @@
       "2026-09-17": 94,
       "2026-09-18": 138,
       "2026-12-17": 169,
-      "2026-12-20": 230,
-      "2026-12-22": 6
+      "2026-12-20": 230
     }
   },
   {
@@ -538,8 +536,8 @@
     "slug": "koelbelinchen-art",
     "status": "up",
     "uptime": "94.53%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "96.12%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "96.13%",
     "uptimeMonth": "99.11%",
     "uptimeYear": "94.53%",
     "time": 1597,
@@ -609,8 +607,7 @@
       "2026-09-17": 85,
       "2026-09-18": 133,
       "2026-12-17": 165,
-      "2026-12-20": 225,
-      "2026-12-22": 1
+      "2026-12-20": 225
     }
   }
 ]
