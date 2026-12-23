@@ -4,15 +4,15 @@
     "url": "https://www.hjstrauss.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.hjstrauss.de.ico",
     "slug": "hj-strauss",
-    "status": "up",
+    "status": "down",
     "uptime": "98.20%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.55%",
-    "uptimeMonth": "98.98%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "95.35%",
+    "uptimeMonth": "98.93%",
     "uptimeYear": "94.74%",
     "time": 1544,
     "timeDay": 1739,
-    "timeWeek": 1376,
+    "timeWeek": 1357,
     "timeMonth": 1475,
     "timeYear": 1541,
     "dailyMinutesDown": {
@@ -108,7 +108,8 @@
       "2026-09-18": 152,
       "2026-12-17": 184,
       "2026-12-20": 244,
-      "2026-12-22": 21
+      "2026-12-22": 21,
+      "2026-12-23": 20
     }
   },
   {
@@ -116,15 +117,15 @@
     "url": "https://www.reimeohnesinnundverstand.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.reimeohnesinnundverstand.de.ico",
     "slug": "reime-ohne-sinn-und-verstand",
-    "status": "up",
-    "uptime": "98.22%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.69%",
-    "uptimeMonth": "99.01%",
+    "status": "down",
+    "uptime": "98.23%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "95.54%",
+    "uptimeMonth": "98.97%",
     "uptimeYear": "94.83%",
     "time": 1529,
     "timeDay": 1692,
-    "timeWeek": 1618,
+    "timeWeek": 1577,
     "timeMonth": 1539,
     "timeYear": 1533,
     "dailyMinutesDown": {
@@ -219,7 +220,8 @@
       "2026-09-18": 148,
       "2026-12-17": 179,
       "2026-12-20": 240,
-      "2026-12-22": 16
+      "2026-12-22": 16,
+      "2026-12-23": 15
     }
   },
   {
@@ -227,15 +229,15 @@
     "url": "https://www.griffo.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.griffo.de.ico",
     "slug": "griffo",
-    "status": "up",
+    "status": "down",
     "uptime": "98.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.94%",
-    "uptimeMonth": "99.07%",
+    "uptimeDay": "99.30%",
+    "uptimeWeek": "95.84%",
+    "uptimeMonth": "99.04%",
     "uptimeYear": "94.87%",
-    "time": 1563,
+    "time": 1564,
     "timeDay": 1742,
-    "timeWeek": 1381,
+    "timeWeek": 1353,
     "timeMonth": 1488,
     "timeYear": 1559,
     "dailyMinutesDown": {
@@ -329,7 +331,8 @@
       "2026-09-17": 99,
       "2026-09-18": 143,
       "2026-12-17": 174,
-      "2026-12-20": 235
+      "2026-12-20": 235,
+      "2026-12-23": 10
     }
   },
   {
@@ -337,15 +340,15 @@
     "url": "https://www.opahansi.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.opahansi.de.ico",
     "slug": "opa-hansi",
-    "status": "up",
+    "status": "down",
     "uptime": "97.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.04%",
-    "uptimeMonth": "99.09%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "95.99%",
+    "uptimeMonth": "99.08%",
     "uptimeYear": "94.89%",
-    "time": 818,
+    "time": 819,
     "timeDay": 910,
-    "timeWeek": 740,
+    "timeWeek": 699,
     "timeMonth": 757,
     "timeYear": 813,
     "dailyMinutesDown": {
@@ -436,7 +439,8 @@
       "2026-09-17": 94,
       "2026-09-18": 138,
       "2026-12-17": 169,
-      "2026-12-20": 230
+      "2026-12-20": 230,
+      "2026-12-23": 5
     }
   },
   {
@@ -452,9 +456,9 @@
     "uptimeYear": "97.01%",
     "time": 1852,
     "timeDay": 1619,
-    "timeWeek": 2248,
+    "timeWeek": 2230,
     "timeMonth": 2310,
-    "timeYear": 1860,
+    "timeYear": 1861,
     "dailyMinutesDown": {
       "2026-08-13": 75,
       "2026-08-14": 143,
@@ -531,15 +535,15 @@
     "url": "https://www.koelbelinchen.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.koelbelinchen.de.ico",
     "slug": "koelbelinchen-art",
-    "status": "up",
+    "status": "down",
     "uptime": "94.55%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "96.13%",
     "uptimeMonth": "99.11%",
     "uptimeYear": "94.55%",
     "time": 1597,
     "timeDay": 1748,
-    "timeWeek": 1434,
+    "timeWeek": 1422,
     "timeMonth": 1511,
     "timeYear": 1597,
     "dailyMinutesDown": {
@@ -604,7 +608,8 @@
       "2026-09-17": 85,
       "2026-09-18": 133,
       "2026-12-17": 165,
-      "2026-12-20": 225
+      "2026-12-20": 225,
+      "2026-12-23": 1
     }
   }
 ]
